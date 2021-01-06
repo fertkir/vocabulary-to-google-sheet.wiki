@@ -1,6 +1,5 @@
-# How to install
-[Mozilla Firefox](#firefox)  
-[Google Chrome](#chrome)
+* [Mozilla Firefox](#firefox)  
+* [Google Chrome](#chrome)
 
 <a name="firefox"/>
 

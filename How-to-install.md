@@ -40,6 +40,10 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-7.png)
 
+8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see [Save] links there:
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-8.png)
+
 <a name="chrome"/>
 
 ## Google Chrome

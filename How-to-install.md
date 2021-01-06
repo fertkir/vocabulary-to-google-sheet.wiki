@@ -63,9 +63,9 @@ _Accept the dialog by clicking "Add"._
 <a name="chrome"/>
 
 ## Google Chrome
-Manual for Chrome is to be added. Please use the one for [Firefox](#firefox), it's very similar.
+Manual for Chrome is to be added. Please use the one [for Firefox](#firefox), it's very similar.
 
 <a name="kiwi"/>
 
 ## Kiwi Browser
-Manual for Kiwi is to be added. Please use the one for [Firefox](#firefox).
+Manual for Kiwi is to be added. Please use the one [for Firefox](#firefox).

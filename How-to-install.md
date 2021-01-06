@@ -58,6 +58,8 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
 
+12. Congratulations!
+
 <a name="chrome"/>
 
 ## Google Chrome

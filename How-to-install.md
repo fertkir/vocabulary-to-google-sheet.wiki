@@ -1,4 +1,10 @@
-# Mozilla Firefox
+# How to install
+[Mozilla Firefox](#firefox)  
+[Google Chrome](#chrome)
+
+<a name="firefox"/>
+
+## Mozilla Firefox
 1. Go to [extension page](https://addons.mozilla.org/en-US/firefox/addon/vocabulary-to-google-sheet/) and click "Add to Firefox".
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-1.png)
@@ -8,3 +14,7 @@ Extension requires this permission: "Access your data for all websites". This pe
 _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-2.png)
+
+<a name="chrome"/>
+
+## Google Chrome

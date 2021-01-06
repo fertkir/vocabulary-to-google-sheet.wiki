@@ -1,5 +1,6 @@
 * [Mozilla Firefox](#firefox)  
 * [Google Chrome](#chrome)
+* [Kiwi Browser (Android)](#kiwi)
 
 <a name="firefox"/>
 
@@ -17,3 +18,7 @@ _Accept the dialog by clicking "Add"._
 <a name="chrome"/>
 
 ## Google Chrome
+
+<a name="kiwi"/>
+
+## Kiwi Browser

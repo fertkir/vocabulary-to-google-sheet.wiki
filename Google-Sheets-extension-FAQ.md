@@ -10,7 +10,7 @@ To be added...
 <a name="data-corruption"/>
 
 ### Data in a spreadsheet was corrupted by the add-on due to a bug
-This is a likely case, since the add-on might contain bugs like any other software. Fortunately, Google Sheets store document's change history. If something has been messed up, you can restore your data. You can read more [here](https://support.google.com/docs/answer/190843?co=GENIE.Platform%3DDesktop&hl=en#zippy=%2Crestore-an-earlier-version).
+This is a likely case, since the add-on might contain bugs like any other software. Fortunately, Google Sheets store document's change history. If something has been messed up, [you can restore your data](https://support.google.com/docs/answer/190843?co=GENIE.Platform%3DDesktop&hl=en#zippy=%2Crestore-an-earlier-version). Also please don't forget to [create a new issue](https://bitbucket.org/fertkir/vocabulary-90/issues) for the add-on.
 
 <a name="how-to-raise-an-issue"/>
 

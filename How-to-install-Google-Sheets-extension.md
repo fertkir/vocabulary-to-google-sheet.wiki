@@ -31,4 +31,4 @@ Click **Add-ons** -> **Vocabulary 90** -> **Add new vocabulary sheet**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-install-6.png)
 
-8. In case of any issues please contact developer using **Add-ons** -> **Vocabulary 90** -> **Help**.
+8. In case of any issues please refer to **Add-ons** -> **Vocabulary 90** -> **Help**.

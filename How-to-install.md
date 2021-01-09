@@ -150,6 +150,22 @@ _Accept the dialog by clicking "Add extension"._
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.jpg" width="400" />
 
-8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
+10. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.jpg" width="400" />
+
+11. You'll be asked to log in to your Google account. After that you'll see the following dialogs asking you to allow the browser extension to "_See, edit, create and delete your spreadsheets in Google Drive_". Click **Allow**.
+<p float="left">
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-8.jpg" width="400" />
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-9.jpg" width="400" /> 
+</p>
+
+12. The dialog will close and you will see that **[Save]** link became **Saved**.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-7.jpg)
+
+13. Check that the sentence has been added to our Google Sheet:
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
+
+14. Congratulations!

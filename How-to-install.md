@@ -162,7 +162,7 @@ _Accept the dialog by clicking "Add extension"._
 
 12. The dialog will close and you will see that **[Save]** link became **Saved**.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-7.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-7.jpg" width="400" />
 
 13. Check that the sentence has been added to our Google Sheet:
 

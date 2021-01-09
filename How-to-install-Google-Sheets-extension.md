@@ -7,7 +7,7 @@
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-install-1-1.png)
 
 3. Go to [Google Sheets](http://sheets.google.com/) and open an existing sheet or create a new one.  
-Go to **Add-ons** -> **Vocabulary 90** -> **Add new vocabulary sheet**.
+Click **Add-ons** -> **Vocabulary 90** -> **Add new vocabulary sheet**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-install-2.png)
 

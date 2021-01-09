@@ -1,6 +1,7 @@
 * [How to install the extension?](#how-to-install)  
 * [[Save] links disappeared from a dictionary web site](#links-disappeared)
 * [I want more dictionaries to be supported!](#more-dictionaries-support)
+* [I didn't find an answer to my question on this page](#how-to-raise-an-issue)
 
 <a name="how-to-install"/>
 
@@ -17,3 +18,8 @@ Read [here](How-to-install).
 
 ### I want more dictionaries to be supported!
 Like [in the previous paragraph](#links-disappeared), please [create a new issue](https://github.com/fertkir/vocabulary-to-google-sheet/issues) or update the [site-settings.json](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/common/sites-settings.js) yourself and [create a pull request](https://github.com/fertkir/vocabulary-to-google-sheet/pulls).
+
+<a name="how-to-raise-an-issue"/>
+
+### I didn't find an answer to my question on this page
+Please [create an issue](https://github.com/fertkir/vocabulary-to-google-sheet/issues) which describes your problem.

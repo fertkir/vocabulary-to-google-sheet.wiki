@@ -117,4 +117,5 @@ _Accept the dialog by clicking "Add extension"._
 <a name="kiwi"/>
 
 ## Kiwi Browser
-Manual for Kiwi is to be added. Please use the one [for Firefox](#firefox).
+1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) if you haven't installed it yet.
+2. 

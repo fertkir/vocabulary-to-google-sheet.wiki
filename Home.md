@@ -1,1 +1,1 @@
-* [How to install the extension](How-to-install)
+* [How to install browser extension](How-to-install)

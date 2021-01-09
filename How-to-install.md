@@ -94,6 +94,26 @@ _Accept the dialog by clicking "Add extension"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-5.png)
 
+8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-6.png)
+
+9. You'll be asked to log in to your Google account. After that you'll see the following dialogs asking you to allow the browser extension to "_See, edit, create and delete your spreadsheets in Google Drive_". Click **Allow**.
+<p float="left">
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-7.png" width="400" />
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-8.png" width="400" /> 
+</p>
+
+10. The dialog will close and you will see that **[Save]** link became **Saved**.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-9.png)
+
+11. Check that the sentence has been added to our Google Sheet:
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
+
+12. Congratulations!
+
 <a name="kiwi"/>
 
 ## Kiwi Browser

@@ -118,4 +118,38 @@ _Accept the dialog by clicking "Add extension"._
 
 ## Kiwi Browser
 1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) if you haven't installed it yet.
+
 2. On your smartphone go to [Releases page](https://github.com/fertkir/vocabulary-to-google-sheet/releases) and download the latest kiwi-[version].crx, e.g. currently it's [kiwi-0.3.5.crx](https://github.com/fertkir/vocabulary-to-google-sheet/releases/download/0.3.5/kiwi-0.3.5.crx).
+
+3. Go to **Settings** -> **Extensions**.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-1.png)
+
+4. Click **Load**. Using your file manager select previously downloaded kiwi-[version].crx file.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-2.png)
+
+6. When extension is loaded, click **Details**.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3.png)
+
+7. Open **Extension options**.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-4.png)
+
+8. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
+
+9. Do the following:
+> * insert the copied id to _Spreadsheet ID_ input
+> * select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
+> * edit names of sheets if in your Google Sheet they are named differently
+> * click **Save** to save the preferences
+> * click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.png)
+
+8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.png)

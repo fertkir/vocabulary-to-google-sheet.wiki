@@ -73,19 +73,19 @@ _Accept the dialog by clicking "Add extension"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-2.png)
 
-3. Go to **Extensions** -> *Vocabulary to Google Sheet* -> **Options**.
+3. Go to **Extensions** -> **Vocabulary to Google Sheet** -> **Options**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-3.png)
 
-5. You will see the extension preferences dialog:
+4. You will see the extension preferences dialog:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-4.png)
 
-6. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
+5. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
 
-7. Do the following:
+6. Do the following:
 > * insert the copied id to _Spreadsheet ID_ input
 > * select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
 > * edit names of sheets if in your Google Sheet they are named differently

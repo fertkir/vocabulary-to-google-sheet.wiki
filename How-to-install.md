@@ -123,19 +123,19 @@ _Accept the dialog by clicking "Add extension"._
 
 3. Go to **Settings** -> **Extensions**.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-1.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-1.jpg" width="400" />
 
 4. Click **Load**. Using your file manager select previously downloaded kiwi-[version].crx file.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-2.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-2.jpg" width="400" />
 
 6. When extension is loaded, click **Details**.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3.jpg" width="400" />
 
 7. Open **Extension options**.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-4.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-4.jpg" width="400" />
 
 8. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
 
@@ -148,8 +148,8 @@ _Accept the dialog by clicking "Add extension"._
 > * click **Save** to save the preferences
 > * click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.jpg" width="400" />
 
 8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.jpg)
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.jpg" width="400" />

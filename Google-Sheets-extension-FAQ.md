@@ -9,6 +9,7 @@
 Sometimes there might be no Internet on your phone when you decided to repeat your vocabulary.
 1. Install [one of these offline dictionaries for Android](https://play.google.com/store/apps/dev?id=7909003501452794484).
 2. Set the URL template to _https://en.wiktionary.org/wiki/%s_ (for English).
+
 Now you can click the **word in bold** and it will be opened in [offline English dictionary](https://play.google.com/store/apps/details?id=livio.pack.lang.en_US).
 
 <a name="data-corruption"/>

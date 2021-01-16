@@ -13,6 +13,8 @@ When repeating your regular email with vocabulary you might forget meanings of s
 3. Insert, for example, _https://dictionary.cambridge.org/dictionary/english/%s_ for Cambridge Dictionary (where **%s** is a placeholder for target word).
 4. Now, when you click on word in bold in an email, Cambridge Dictionary will be opened.
 
+Sometimes, you would like to open different words in different dictionaries. For this purpose, you can just fill the value in URL column. Now in you click on ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/link-symbol.png) symbol in an email and the link will be opened.
+
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-1.jpg" width="400" />
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-2.jpg" width="400" />
 

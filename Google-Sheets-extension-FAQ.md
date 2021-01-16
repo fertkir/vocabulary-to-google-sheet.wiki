@@ -9,6 +9,9 @@
 ### How to open an online dictionary when clicking **words in bold**?
 To be added...
 
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-1.jpg" width="400" />
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-2.jpg" width="400" />
+
 <a name="how-to-open-offline-dictionary"/>
 
 ### How to open an offline dictionary when clicking **words in bold**?
@@ -17,6 +20,9 @@ Sometimes there might be no Internet on your phone when you decided to repeat yo
 2. Set the URL template to _https://en.wiktionary.org/wiki/%s_ (for English).
 
 Now you can click the **word in bold** and it will be opened in [offline English dictionary](https://play.google.com/store/apps/details?id=livio.pack.lang.en_US).
+
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-1.jpg" width="400" />
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-3.jpg" width="400" />
 
 <a name="data-corruption"/>
 

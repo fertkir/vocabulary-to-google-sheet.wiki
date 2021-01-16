@@ -10,10 +10,13 @@
 When repeating your regular email with vocabulary you might forget meanings of some words (especially if this is you first iteration). The extension allows you to open an online dictionary page.
 1. Open your Google Sheet with vocabulary.  
 2. Right mouse button click on D1 cell (**URL** header) -> Insert note.
-3. Insert, for example, _https://dictionary.cambridge.org/dictionary/english/%s_ for Cambridge Dictionary (where **%s** is a placeholder for target word).
+3. Insert, for example, _https://dictionary.cambridge.org/dictionary/english/%s_ for Cambridge Dictionary (where **%s** is a placeholder for target word).  
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-4.png)  
 4. Now, when you click on word in bold in an email, Cambridge Dictionary will be opened.
 
-Sometimes, you would like to open different words in different dictionaries. For this purpose, you can just fill the value in URL column. Now in you click on ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/link-symbol.png) symbol in an email and the link will be opened.
+Sometimes, you would like to open different words in different dictionaries. For this purpose, you can just fill the value in URL column.  
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-5.png)  
+Now in you click on ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/link-symbol.png) symbol in an email and the link will be opened.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-1.jpg" width="400" />
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-2.jpg" width="400" />

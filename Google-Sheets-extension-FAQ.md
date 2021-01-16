@@ -16,7 +16,7 @@ When repeating your regular email with vocabulary you might forget meanings of s
 
 Sometimes, you would like to open different words in different dictionaries. For this purpose, you can just fill the value in URL column.  
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-5.jpg)  
-Now in you click on ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/link-symbol.png) symbol in an email and the link will be opened.
+Now if you click on ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/link-symbol.png) symbol in an email and the link will be opened.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-1.jpg" width="400" />
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/google-sheets-faq-2.jpg" width="400" />

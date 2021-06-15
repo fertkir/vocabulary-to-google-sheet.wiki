@@ -37,14 +37,14 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-8.png)
 
-7. Do the following:
-> * insert the copied id to _Spreadsheet ID_ input
-> * select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
-> * edit names of sheets if in your Google Sheet they are named differently
-> * click **Save** to save the preferences
-> * click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
+7. In extension preferences do the following:
+* select a spreadsheet where you want to save sentences (you'll be provided with a list of all the spreadsheets you can edit)
+* select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
+* edit names of sheets if in your Google Sheet they are named differently
+* click **Save** to save the preferences
+* click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-7.png)
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-5.png)
 
 8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
 

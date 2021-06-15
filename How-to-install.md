@@ -23,11 +23,11 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-4.png)
 
-5. You will see the extension preferences dialog:
+5. You will see the extension preferences dialog (see the screenshot below). Also a new window will be opened, where you'll be asked to log in to your Google account. If it hasn't opened, try clicking on a Spreadsheet selection dropdown.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-5.png)
 
-6. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
+6. After that you'll see the following dialogs asking you to allow the browser extension to "_See, edit, create and delete your spreadsheets in Google Drive_". Click **Allow**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
 

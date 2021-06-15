@@ -163,12 +163,12 @@ _Accept the dialog by clicking "Add extension"._
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-12.jpg" width="400" />
 
-12. The dialog will close and you will see that **[Save]** link became **Saved**.
+11. The dialog will close and you will see that **[Save]** link became **Saved**.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-13.jpg" width="400" />
 
-13. Check that the sentence has been added to our Google Sheet:
+12. Check that the sentence has been added to our Google Sheet:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
 
-14. Congratulations!
+13. Congratulations!

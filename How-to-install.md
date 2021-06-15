@@ -50,15 +50,15 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-9.png)
 
-10. The dialog will close and you will see that **[Save]** link became **Saved**.
+9. The dialog will close and you will see that **[Save]** link became **Saved**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-11.png)
 
-11. Check that the sentence has been added to our Google Sheet:
+10. Check that the sentence has been added to our Google Sheet:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
 
-12. Congratulations!
+11. Congratulations!
 
 <a name="chrome"/>
 
@@ -77,42 +77,38 @@ _Accept the dialog by clicking "Add extension"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-3.png)
 
-4. You will see the extension preferences dialog:
+4. You will see the extension preferences dialog (see the screenshot below). Also a new window will be opened, where you'll be asked to log in to your Google account. If it hasn't opened, try clicking on a Spreadsheet selection dropdown.
+
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-4.png)
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-4-1.png)
+
+5. After that you'll need to allow the browser extension to:
+* _See information about your Google Drive files_.
+* _See, edit, create and delete your spreadsheets in Google Drive_.
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-4-2.png)
+
+6. In extension preferences do the following:
+* select a spreadsheet where you want to save sentences (you'll be provided with a list of all the spreadsheets you can edit)
+* select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
+* edit names of sheets if in your Google Sheet they are named differently
+* click **Save** to save the preferences
+* click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-4.png)
 
-5. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
-
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
-
-6. Do the following:
-> * insert the copied id to _Spreadsheet ID_ input
-> * select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
-> * edit names of sheets if in your Google Sheet they are named differently
-> * click **Save** to save the preferences
-> * click **Reload site settings** to update the sentences parser rules to the latest version (rules might be updated independently from the browser extension in order to quicken possible updates)
-
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-5.png)
-
-8. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
+7. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-6.png)
 
-9. You'll be asked to log in to your Google account. After that you'll see the following dialogs asking you to allow the browser extension to "_See, edit, create and delete your spreadsheets in Google Drive_". Click **Allow**.
-<p float="left">
-  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-7.png" width="400" />
-  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-8.png" width="400" /> 
-</p>
-
-10. The dialog will close and you will see that **[Save]** link became **Saved**.
+8. The dialog will close and you will see that **[Save]** link became **Saved**.
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-9.png)
 
-11. Check that the sentence has been added to our Google Sheet:
+9. Check that the sentence has been added to our Google Sheet:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
 
-12. Congratulations!
+10. Congratulations!
 
 <a name="kiwi"/>
 

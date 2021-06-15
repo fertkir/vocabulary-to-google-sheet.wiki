@@ -133,9 +133,11 @@ _Accept the dialog by clicking "Add extension"._
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-4.jpg" width="400" />
 
-8. Let's suppose you have a Google Sheet like the one below. You need to copy its id: on the screenshot its highlighted:
-
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
+8. The extension preferences dialog will be opened. Also will opened a Google login dialog. Please log in.
+<p float="left">
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.jpg" width="400" />
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.jpg" width="400" /> 
+</p>
 
 9. Do the following:
 > * insert the copied id to _Spreadsheet ID_ input

@@ -27,10 +27,9 @@ _Accept the dialog by clicking "Add"._
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-5.png)
 
-6. After that you'll see the following dialogs asking you to allow the browser extension to:
+6. After that you'll have to allow the browser extension to:
 * _See information about your Google Drive files_.
 * _See, edit, create and delete your spreadsheets in Google Drive_.
-Click **Allow** for both of them.
 <p float="left">
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png" width="400" />
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-7.png" width="400" /> 

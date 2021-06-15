@@ -35,7 +35,7 @@ _Accept the dialog by clicking "Add"._
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-7.png" width="400" /> 
 </p>
 
-![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-6.png)
+![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-8.png)
 
 7. Do the following:
 > * insert the copied id to _Spreadsheet ID_ input

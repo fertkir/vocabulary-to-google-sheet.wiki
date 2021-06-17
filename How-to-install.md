@@ -127,7 +127,7 @@ _Accept the dialog by clicking "Add extension"._
 
 4. You will see that you have the extension installed. Click **Details**
 
-<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3.jpg" width="400" />
+<img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3-1.jpg" width="400" />
 
 6. Open **Extension options**.
 

@@ -1,6 +1,6 @@
-* [Mozilla Firefox](#firefox)  
-* [Google Chrome](#chrome)
-* [Kiwi Browser (Android)](#kiwi)
+* [Mozilla Firefox (desktop)](#firefox)  
+* [Google Chrome (desktop)](#chrome)
+* [Android (Kiwi Browser or Yandex Browser)](#kiwi)
 
 <a name="firefox"/>
 

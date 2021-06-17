@@ -117,8 +117,8 @@ _Accept the dialog by clicking "Add extension"._
 
 2. On your smartphone in Kiwi/Yandex browser go to the [extension page](https://chrome.google.com/webstore/detail/vocabulary-to-google-shee/iihhhbkpnemncnmefhffhfiecmilppnf) and click "Add to Chrome". The browser will ask whether you agree with permissions you grant to the extension. Accept the dialog.
 <p float="left">
-  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-0-1.png" width="400" />
-  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-0-2.png" width="400" /> 
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-0-1.jpg" width="400" />
+  <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-0-2.jpg" width="400" /> 
 </p>
 
 3. Further steps will be described for Kiwi Browser, but they are similar for any other. Go to **Settings** -> **Extensions**.

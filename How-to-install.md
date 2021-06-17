@@ -4,7 +4,7 @@
 
 <a name="firefox"/>
 
-## Mozilla Firefox
+## Mozilla Firefox (desktop)
 1. Go to [extension page](https://addons.mozilla.org/en-US/firefox/addon/vocabulary-to-google-sheet/) and click "Add to Firefox".
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-1.png)
@@ -62,7 +62,7 @@ _Accept the dialog by clicking "Add"._
 
 <a name="chrome"/>
 
-## Google Chrome
+## Google Chrome (desktop)
 1. Go to [extension page](https://chrome.google.com/webstore/detail/vocabulary-to-google-shee/iihhhbkpnemncnmefhffhfiecmilppnf) and click "Add to Chrome".
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/chrome-install-1.png)
@@ -112,10 +112,10 @@ _Accept the dialog by clicking "Add extension"._
 
 <a name="kiwi"/>
 
-## Kiwi Browser
-1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) if you haven't installed it yet.
+## Android
+1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) or [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser) if you haven't installed one of them yet.
 
-2. On your smartphone go to [Releases page](https://github.com/fertkir/vocabulary-to-google-sheet/releases) and download the latest kiwi-[version].crx, e.g. currently it's [kiwi-0.3.8.crx](https://github.com/fertkir/vocabulary-to-google-sheet/releases/download/v0.3.8/kiwi-0.3.8.crx).
+2. On your smartphone in Kiwi/Yandex browser go to the [extension page](https://chrome.google.com/webstore/detail/vocabulary-to-google-shee/iihhhbkpnemncnmefhffhfiecmilppnf) and click "Add to Chrome".
 
 3. Go to **Settings** -> **Extensions**.
 

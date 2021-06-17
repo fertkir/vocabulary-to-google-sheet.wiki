@@ -129,17 +129,17 @@ _Accept the dialog by clicking "Add extension"._
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-3-1.jpg" width="400" />
 
-6. Open **Extension options**.
+5. Open **Extension options**.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-4.jpg" width="400" />
 
-7. The extension preferences dialog will be opened. Also will be opened a Google login dialog. Please log in.
+6. The extension preferences dialog will be opened. Also will be opened a Google login dialog. Please log in.
 <p float="left">
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-5.jpg" width="400" />
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-6.jpg" width="400" /> 
 </p>
 
-8. After that you'll need to allow the browser extension to:
+7. After that you'll need to allow the browser extension to:
 * _See information about your Google Drive files_.
 * _See, edit, create and delete your spreadsheets in Google Drive_.
 <p float="left">
@@ -148,7 +148,7 @@ _Accept the dialog by clicking "Add extension"._
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-9.jpg" width="400" /> 
 </p>
 
-9. In extension preferences do the following:
+8. In extension preferences do the following:
 * select a spreadsheet where you want to save sentences (you'll be provided with a list of all the spreadsheets you can edit)
 * select _Save URLs_ checkbox, if you want to save the link to the dictionary page alongside the sentence
 * edit names of sheets if in your Google Sheet they are named differently
@@ -159,16 +159,16 @@ _Accept the dialog by clicking "Add extension"._
   <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-11.jpg" width="400" /> 
 </p>
 
-10. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
+9. Let's check that everything works. Go to [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/car). You should see **[Save]** links there. Click on the first one.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-12.jpg" width="400" />
 
-11. The dialog will close and you will see that **[Save]** link became **Saved**.
+10. The dialog will close and you will see that **[Save]** link became **Saved**.
 
 <img src="https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/kiwi-install-13.jpg" width="400" />
 
-12. Check that the sentence has been added to our Google Sheet:
+11. Check that the sentence has been added to our Google Sheet:
 
 ![](https://github.com/fertkir/vocabulary-to-google-sheet/blob/main/wiki/firefox-install-12.png)
 
-13. Congratulations!
+12. Congratulations!

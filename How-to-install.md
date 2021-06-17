@@ -113,7 +113,7 @@ _Accept the dialog by clicking "Add extension"._
 <a name="kiwi"/>
 
 ## Android
-1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) or [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser) if you haven't installed one of them yet.
+1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) or [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser) if you haven't installed any of them yet.
 
 2. On your smartphone in Kiwi/Yandex browser go to the [extension page](https://chrome.google.com/webstore/detail/vocabulary-to-google-shee/iihhhbkpnemncnmefhffhfiecmilppnf) and click "Add to Chrome". The browser will ask whether you agree with permissions you grant to the extension. Accept the dialog.
 <p float="left">

@@ -2,6 +2,7 @@
 * [How to open an offline dictionary when clicking **words in bold**?](#how-to-open-offline-dictionary)
 * [Data in a spreadsheet was corrupted by the add-on due to a bug](#data-corruption)
 * [Can I undo changes made in a spreadsheet by the add-on?](#undo-changes)
+* [Can I delete some rows in Vocabulary spreadsheet? Won't it break the algorithm?](#delete-rows)
 * [I didn't find an answer to my question on this page](#how-to-raise-an-issue)
 
 <a name="how-to-open-online-dictionary"/>
@@ -43,6 +44,11 @@ This is a likely case, since the add-on might contain bugs like any other softwa
 
 ### Can I undo changes made in a spreadsheet by the add-on?
 Like in the previous paragraph: yes, [you can](https://support.google.com/docs/answer/190843?co=GENIE.Platform%3DDesktop&hl=en#zippy=%2Crestore-an-earlier-version).
+
+<a name="delete-rows"/>
+
+### Can I delete some rows in Vocabulary spreadsheet? Won't it break the algorithm?
+If you've decided that you don't want some sentences to be sent (if you've added them twice, for instance), you can safely delete them from the spreadsheet. This won't break the algorithm.
 
 <a name="how-to-raise-an-issue"/>
 

@@ -3,6 +3,7 @@
 * [Data in a spreadsheet was corrupted by the add-on due to a bug](#data-corruption)
 * [Can I undo changes made in a spreadsheet by the add-on?](#undo-changes)
 * [Can I delete some rows in Vocabulary spreadsheet? Won't it break the algorithm?](#delete-rows)
+* [Can a spreadsheet contain some sheets without vocabulary? How to prevent them from being handled by the add-on?](#hide-sheets)
 * [I didn't find an answer to my question on this page](#how-to-raise-an-issue)
 
 <a name="how-to-open-online-dictionary"/>
@@ -49,6 +50,11 @@ Like in the previous paragraph: yes, [you can](https://support.google.com/docs/a
 
 ### Can I delete some rows in Vocabulary spreadsheet? Won't it break the algorithm?
 If you've decided that you don't want some sentences to be sent (if you've added them twice, for instance), you can safely delete them from the spreadsheet. This won't break the algorithm.
+
+<a name="hide-sheets"/>
+
+### Can a spreadsheet contain some sheets without vocabulary? How to prevent them from being handled by the add-on?
+You can hide a sheet. Hidden sheets aren't handled by the add-on.
 
 <a name="how-to-raise-an-issue"/>
 
